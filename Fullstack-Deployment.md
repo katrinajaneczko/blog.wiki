@@ -80,7 +80,7 @@ Advanced details: Also didn't touch this.
 Number of instances: `1`.
 
 #### Static IP Assignment
-Go ahead and launch that bad boy and take a look at the Instance summary. You should see `Public IPv4 DNS` has a blank value. Oh no! How is your mom going to see your site? Don't panic, we still have to allocate a static IP, for which AWS has the AWS Elastic IP address feature, which you can [read aout here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html?icmpid=docs_ec2_console#using-instance-addressing-eips-allocating). 
+Go ahead and launch that bad boy and take a look at the Instance summary. You should see `Public IPv4 DNS` has a blank value. Oh no! How is your mom going to see your site? Don't panic, we still have to allocate a static IP, for which AWS has the AWS Elastic IP address feature, which you can [read about here](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html?icmpid=docs_ec2_console#using-instance-addressing-eips-allocating). 
 
 Why are we doing this? Well, if we had left the auto-assign public IP option enabled, AWS would assign a public IP address to the EC2 instance for us, but it would automatically change every time you stop and start the instance. When you use EC2 to host a website, you want to use a static IP so your website will always be available at the same address.
 
